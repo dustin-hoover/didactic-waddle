@@ -67,14 +67,14 @@
   "halt_price": null
  },
  "reserve": {
-  "reserve": 125.89841349484945,
+  "reserve": 125.91910912446504,
   "hwm": 1188.5078803508084,
   "skims": 1,
-  "yield_earned": 1.520402112991372,
+  "yield_earned": 1.5410977426069639,
   "reinvests": 0,
   "total_reinvested": 0.0,
   "trading_base": 1000.0
  },
- "last_ts": 1795996800000,
+ "last_ts": 1796083200000,
  "started_ts": 1788998400000
 }
